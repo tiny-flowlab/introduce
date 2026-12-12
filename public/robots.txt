@@ -14,3 +14,5 @@ User-agent: Meta-ExternalAgent
 User-agent: Bytespider
 User-agent: cohere-training-data-crawler
 Disallow: /
+
+Sitemap: https://tiny-flowlab.com/sitemap.xml

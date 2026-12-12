@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<link rel="canonical" href="https://tiny-flowlab.com/tiny_brain/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>tiny_brain — tiny_flowlab</title>
   <meta name="description" content="tiny_brain: Tiny의 세컨드브레인 관제탑 — 대화와 북마크를 수집·구조화하고, 사람의 검토를 거쳐 공유하는 개인 지식 파이프라인.">
@@ -41,21 +42,21 @@ html[lang="ko"] [data-lang="en"],html[lang="en"] [data-lang="ko"]{display:none!i
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.1rem 3rem;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(20px);background:rgba(7,8,15,.72);border-bottom:1px solid var(--border)}
 .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
-.brand-name{font-family:var(--mono);font-size:.9rem;font-weight:600;letter-spacing:.06em}
+.brand-name{font-family:var(--mono);font-size:.875rem;font-weight:600;letter-spacing:.04em}
 .brand-name b{color:var(--accent2);font-weight:600}
-.brand-by{font-family:var(--mono);font-size:.62rem;color:var(--text-faint);letter-spacing:.08em;border-left:1px solid var(--border);padding-left:.75rem}
+.brand-by{font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.04em;border-left:1px solid var(--border);padding-left:.75rem}
 .nav-right{display:flex;align-items:center;gap:2rem}
 .nav-links{display:flex;gap:2rem}
-.nav-links a{font-family:var(--mono);font-size:.72rem;color:var(--text-dim);text-decoration:none;letter-spacing:.08em;text-transform:uppercase;transition:color .3s}
+.nav-links a{font-family:var(--mono);font-size:.75rem;color:var(--text-dim);text-decoration:none;letter-spacing:.04em;text-transform:uppercase;transition:color .3s}
 .nav-links a:hover{color:var(--accent)}
 .lang-toggle{display:flex;border:1px solid var(--border);border-radius:100px;overflow:hidden;background:rgba(255,255,255,.02)}
-.lang-btn{font-family:var(--mono);font-size:.65rem;padding:.35rem .7rem;color:var(--text-faint);background:transparent;border:none;cursor:pointer;letter-spacing:.06em}
+.lang-btn{font-family:var(--mono);font-size:.75rem;padding:.35rem .7rem;color:var(--text-faint);background:transparent;border:none;cursor:pointer;letter-spacing:.04em}
 .lang-btn.active{color:#fff;background:rgba(255,255,255,.1)}
 
 /* COMMON */
 section{padding:7rem 3rem}
 .wrap{max-width:1120px;margin:0 auto}
-.eyebrow{font-family:var(--mono);font-weight:700;font-size:.7rem;color:var(--accent2);letter-spacing:.16em;text-transform:uppercase;margin-bottom:1.1rem}
+.eyebrow{font-family:var(--mono);font-weight:700;font-size:.75rem;color:var(--accent2);letter-spacing:.08em;text-transform:uppercase;margin-bottom:1.1rem}
 h2{font-family:var(--sans);font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-bottom:1rem}
 h2 .kr,.kr{font-family:var(--kr)}
 .lead{font-family:var(--kr);color:var(--text-dim);font-size:1rem;line-height:1.85;max-width:620px;font-weight:300}
@@ -67,7 +68,7 @@ h2 .kr,.kr{font-family:var(--kr)}
   radial-gradient(ellipse 34% 39% at 72% 56%,rgba(103,76,173,.14),transparent 76%);pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:4rem;align-items:center;position:relative}
 .badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
-.badge{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(255,255,255,.18);padding:.4rem .9rem;border-radius:100px;background:rgba(255,255,255,.04)}
+.badge{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,.18);padding:.4rem .9rem;border-radius:100px;background:rgba(255,255,255,.04)}
 .badge .dot{width:6px;height:6px;border-radius:50%;background:#7acca8;box-shadow:0 0 10px #7acca8}
 .hero h1{font-family:var(--kr);font-size:clamp(2.3rem,4.6vw,3.6rem);font-weight:700;line-height:1.2;letter-spacing:-.03em;margin-bottom:1.5rem}
 .hero h1 .hl{background:linear-gradient(90deg,var(--accent2),var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -87,16 +88,16 @@ h2 .kr,.kr{font-family:var(--kr)}
 /* hero visual */
 .visual{background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:1.4rem;box-shadow:0 30px 80px rgba(0,0,0,.35)}
 .brief{border:1px solid var(--border);border-radius:10px;padding:1rem 1.1rem;background:rgba(255,255,255,.02);margin-bottom:1rem}
-.brief-label{font-family:var(--mono);font-size:.6rem;color:var(--text-faint);letter-spacing:.14em;text-transform:uppercase;margin-bottom:.5rem}
-.brief-text{font-family:var(--kr);font-size:.88rem;color:var(--text);line-height:1.6}
+.brief-label{font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.5rem}
+.brief-text{font-family:var(--kr);font-size:.875rem;color:var(--text);line-height:1.6}
 .brief-text .caret{display:inline-block;width:2px;height:1em;background:var(--accent2);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.flow-arrow{display:flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.6rem;color:var(--text-faint);letter-spacing:.12em;margin:.2rem 0 1rem;text-transform:uppercase}
+.flow-arrow{display:flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.08em;margin:.2rem 0 1rem;text-transform:uppercase}
 .flow-arrow::before,.flow-arrow::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(113,229,226,.4),transparent)}
 .frames{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
 .frame{aspect-ratio:4/5;border-radius:8px;position:relative;overflow:hidden;border:1px solid var(--border)}
 .frame::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,10,20,.75))}
-.frame span{position:absolute;left:.55rem;bottom:.45rem;z-index:1;font-family:var(--mono);font-size:.56rem;letter-spacing:.1em;color:rgba(255,255,255,.85)}
+.frame span{position:absolute;left:.55rem;bottom:.45rem;z-index:1;font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;color:rgba(255,255,255,.85)}
 .f1{background:linear-gradient(160deg,#2b4a6f,#152238 60%,#0f1a2c)}
 .f2{background:linear-gradient(200deg,#5a4a7a,#1d2340 65%)}
 .f3{background:linear-gradient(140deg,#3c6a74,#14263a 70%)}
@@ -110,9 +111,9 @@ h2 .kr,.kr{font-family:var(--kr)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3.5rem;counter-reset:s}
 .step{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.6rem 1.3rem;position:relative;transition:all .35s}
 .step:hover{border-color:rgba(113,229,226,.3);transform:translateY(-4px)}
-.step-num{font-family:var(--mono);font-size:.68rem;color:var(--accent2);letter-spacing:.12em;margin-bottom:1.2rem}
+.step-num{font-family:var(--mono);font-size:.75rem;color:var(--accent2);letter-spacing:.08em;margin-bottom:1.2rem}
 .step h3{font-family:var(--sans);font-size:1.05rem;font-weight:600;margin-bottom:.55rem}
-.step p{font-family:var(--kr);font-size:.84rem;color:var(--text-dim);line-height:1.7;font-weight:300}
+.step p{font-family:var(--kr);font-size:.875rem;color:var(--text-dim);line-height:1.7;font-weight:300}
 .step:not(:last-child)::after{content:'→';position:absolute;right:-.85rem;top:50%;transform:translateY(-50%);font-family:var(--mono);font-size:.8rem;color:var(--text-faint);z-index:1}
 
 /* FEATURES */
@@ -122,38 +123,38 @@ h2 .kr,.kr{font-family:var(--kr)}
 .f-icon{flex:none;width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(113,229,226,.08);border:1px solid rgba(113,229,226,.18)}
 .f-icon svg{width:20px;height:20px;stroke:var(--accent2);fill:none;stroke-width:1.6}
 .feature h3{font-family:var(--sans);font-size:1.1rem;font-weight:600;margin-bottom:.5rem}
-.feature p{font-family:var(--kr);font-size:.9rem;color:var(--text-dim);line-height:1.75;font-weight:300}
+.feature p{font-family:var(--kr);font-size:.875rem;color:var(--text-dim);line-height:1.75;font-weight:300}
 
 /* STUDIO MOCK */
 .studio{margin-top:3.5rem;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--bg2);box-shadow:0 30px 80px rgba(0,0,0,.3)}
 .studio-bar{display:flex;align-items:center;gap:.5rem;padding:.8rem 1rem;border-bottom:1px solid var(--border);background:rgba(255,255,255,.02)}
 .studio-bar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.12)}
-.studio-bar span{margin-left:.8rem;font-family:var(--mono);font-size:.66rem;color:var(--text-faint);letter-spacing:.06em}
+.studio-bar span{margin-left:.8rem;font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.04em}
 .studio-body{display:grid;grid-template-columns:200px 1fr}
 .side{border-right:1px solid var(--border);padding:1.2rem .8rem;display:flex;flex-direction:column;gap:.2rem}
-.side-h{font-family:var(--mono);font-size:.58rem;color:var(--text-faint);letter-spacing:.14em;text-transform:uppercase;padding:.8rem .7rem .4rem}
-.side a{font-family:var(--sans);font-size:.82rem;color:var(--text-dim);text-decoration:none;padding:.5rem .7rem;border-radius:7px}
+.side-h{font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.08em;text-transform:uppercase;padding:.8rem .7rem .4rem}
+.side a{font-family:var(--sans);font-size:.875rem;color:var(--text-dim);text-decoration:none;padding:.5rem .7rem;border-radius:7px}
 .side a.on{background:rgba(113,229,226,.1);color:var(--text)}
 .main{padding:1.5rem}
 .main-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1.3rem;flex-wrap:wrap}
 .main-head h4{font-family:var(--sans);font-size:1.1rem;font-weight:600}
-.main-head small{display:block;font-family:var(--mono);font-size:.62rem;color:var(--text-faint);letter-spacing:.08em;margin-top:.3rem}
+.main-head small{display:block;font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.04em;margin-top:.3rem}
 .pills{display:flex;gap:.4rem;flex-wrap:wrap}
-.pill{font-family:var(--mono);font-size:.6rem;padding:.3rem .65rem;border-radius:100px;border:1px solid var(--border);color:var(--text-dim)}
+.pill{font-family:var(--mono);font-size:.75rem;padding:.3rem .65rem;border-radius:100px;border:1px solid var(--border);color:var(--text-dim)}
 .pill.ok{color:#7acca8;border-color:rgba(122,204,168,.25)}
 .board{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
 .shot{border:1px solid var(--border);border-radius:10px;overflow:hidden;background:rgba(255,255,255,.015)}
 .shot .frame{aspect-ratio:4/3;border:none;border-radius:0}
 .shot-meta{padding:.6rem .7rem}
-.shot-meta b{display:block;font-family:var(--mono);font-size:.6rem;color:var(--text-faint);letter-spacing:.1em;font-weight:500}
-.shot-meta em{display:block;font-style:normal;font-family:var(--kr);font-size:.74rem;color:var(--text-dim);margin-top:.25rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mock-note{font-family:var(--mono);font-size:.62rem;color:var(--text-faint);letter-spacing:.06em;margin-top:1rem;text-align:right}
+.shot-meta b{display:block;font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.08em;font-weight:500}
+.shot-meta em{display:block;font-style:normal;font-family:var(--kr);font-size:.75rem;color:var(--text-dim);margin-top:.25rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mock-note{font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.04em;margin-top:1rem;text-align:right}
 
 /* CTA */
 .cta{text-align:center}
 .cta .lead{margin:0 auto 2.2rem}
 .cta .ctas{justify-content:center}
-footer{border-top:1px solid var(--border);padding:2rem 3rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.68rem;color:var(--text-faint);letter-spacing:.06em}
+footer{border-top:1px solid var(--border);padding:2rem 3rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.04em}
 footer a{text-decoration:none;color:var(--text-dim)}
 footer a:hover{color:var(--text)}
 .motion-toggle{min-height:24px;padding:.2rem .8rem;border:1px solid var(--border);border-radius:100px;background:transparent;color:var(--text-dim);font:inherit;letter-spacing:inherit;cursor:pointer}
@@ -178,7 +179,7 @@ html.motion-paused .brief-text .caret{animation:none}
   .brand-by{display:none}
   nav{flex-wrap:wrap;row-gap:.35rem}
   .nav-right{display:contents}
-  .nav-links{order:3;width:100%;gap:1.25rem;overflow-x:auto}
+  .nav-links{order:3;width:100%;gap:clamp(.5rem,3vw,1.25rem);overflow-x:auto}
   .nav-links a{padding:.35rem 0;white-space:nowrap}
   section{padding:5rem 1rem}
   .hero{padding-top:6.5rem;min-height:auto}
@@ -197,51 +198,50 @@ html.motion-paused .brief-text .caret{animation:none}
 @media (prefers-reduced-motion:reduce){.flow-lines g{animation:none}.reveal{opacity:1;transform:none;transition:none}.brief-text .caret{animation:none}html{scroll-behavior:auto}}
 
 /* tiny_brain additions */
-h1,h2,h3,p,li{word-break:keep-all;overflow-wrap:break-word}
 .quote{font-family:var(--kr);font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--text);line-height:1.8;border-left:2px solid var(--accent2);padding:.2rem 0 .2rem 1.2rem;margin:0 0 2.4rem;max-width:620px;font-weight:500}
 .hero-panel{background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:1.6rem;box-shadow:0 30px 80px rgba(0,0,0,.35)}
-.hp-label{font-family:var(--mono);font-weight:700;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-faint);margin-bottom:1rem}
+.hp-label{font-family:var(--mono);font-weight:700;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-faint);margin-bottom:1rem}
 .hp-row{display:flex;align-items:center;gap:.8rem;padding:.75rem 0;border-top:1px solid var(--border)}
 .hp-row:first-of-type{border-top:none}
 .hp-dot{flex:none;width:9px;height:9px;border-radius:50%;background:var(--accent2);box-shadow:0 0 10px rgba(113,229,226,.6)}
 .hp-dot.plan{background:transparent;border:1px solid var(--text-faint);box-shadow:none}
-.hp-dot.wip{background:var(--accent3);box-shadow:0 0 10px rgba(181,162,255,.5)}
+.hp-dot.paused{background:var(--text-dim);box-shadow:none}
 .hp-name{font-weight:700;font-size:.92rem;min-width:5.5rem}
-.hp-desc{font-family:var(--kr);font-size:.84rem;color:var(--text-dim);flex:1}
-.hp-state{font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.08em;color:var(--accent2);white-space:nowrap}
-.hp-state.plan{color:var(--text-faint)}.hp-state.wip{color:var(--accent3)}
+.hp-desc{font-family:var(--kr);font-size:.875rem;color:var(--text-dim);flex:1}
+.hp-state{font-family:var(--mono);font-size:.75rem;font-weight:700;letter-spacing:.04em;color:var(--accent2);white-space:nowrap}
+.hp-state.plan{color:var(--text-faint)}.hp-state.paused{color:var(--text-dim)}
 .problem{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
 .problem ul{list-style:none;display:grid;gap:.8rem}
 .problem li{font-family:var(--kr);color:var(--text-dim);line-height:1.7;padding-left:1.4rem;position:relative}
 .problem li::before{content:'';position:absolute;left:0;top:.7em;width:.6rem;height:1px;background:var(--accent2)}
 .problem li b{color:var(--text);font-weight:600}
 .states{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:2.5rem}
-.state{font-family:var(--mono);font-size:.72rem;font-weight:700;padding:.45rem .85rem;border-radius:100px;border:1px solid var(--border);color:var(--text-dim);background:rgba(255,255,255,.02)}
+.state{font-family:var(--mono);font-size:.75rem;font-weight:700;padding:.45rem .85rem;border-radius:100px;border:1px solid var(--border);color:var(--text-dim);background:rgba(255,255,255,.02)}
 .state.human{border-color:rgba(181,162,255,.45);color:var(--accent3)}
 .state.out{border-color:rgba(113,229,226,.45);color:var(--accent2)}
 .state-arrow{color:var(--text-faint);font-size:.8rem}
-.state-note{font-family:var(--kr);font-size:.82rem;color:var(--text-faint);margin-top:1rem}
+.state-note{font-family:var(--kr);font-size:.875rem;color:var(--text-faint);margin-top:1rem}
 .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3rem}
 .principle{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.6rem}
-.principle .num{font-family:var(--mono);font-weight:700;font-size:.66rem;color:var(--accent2);letter-spacing:.12em;margin-bottom:.9rem}
+.principle .num{font-family:var(--mono);font-weight:700;font-size:.75rem;color:var(--accent2);letter-spacing:.08em;margin-bottom:.9rem}
 .principle h3{font-size:1.02rem;font-weight:700;margin-bottom:.5rem}
-.principle p{font-family:var(--kr);font-size:.86rem;color:var(--text-dim);line-height:1.7;font-weight:300}
+.principle p{font-family:var(--kr);font-size:.875rem;color:var(--text-dim);line-height:1.7;font-weight:300}
 .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin-top:3rem}
 .project{background:var(--bg2);border:1px solid var(--border);border-radius:14px;padding:1.8rem;display:flex;flex-direction:column;gap:.7rem}
 .project-top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
-.project-role{font-family:var(--mono);font-weight:700;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2)}
-.project-status{font-family:var(--mono);font-size:.62rem;color:var(--text-faint);letter-spacing:.06em}
+.project-role{font-family:var(--mono);font-weight:700;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
+.project-status{font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.04em}
 .project h3{font-size:1.15rem;font-weight:700}
-.project p{font-family:var(--kr);font-size:.9rem;color:var(--text-dim);line-height:1.7;font-weight:300}
+.project p{font-family:var(--kr);font-size:.875rem;color:var(--text-dim);line-height:1.7;font-weight:300}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.4rem}
-.chip{font-size:.66rem;font-weight:600;padding:.25rem .6rem;border-radius:6px;border:1px solid var(--border);color:var(--text-dim)}
-.project-date{font-family:var(--mono);font-size:.62rem;color:var(--text-faint);letter-spacing:.06em}
+.chip{font-size:.75rem;font-weight:600;padding:.25rem .6rem;border-radius:6px;border:1px solid var(--border);color:var(--text-dim)}
+.project-date{font-family:var(--mono);font-size:.75rem;color:var(--text-faint);letter-spacing:.04em}
 .status-box{display:grid;grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:start;margin-top:2.5rem}
 .status-big{font-family:var(--kr);font-size:clamp(1.3rem,2.4vw,1.75rem);font-weight:700;line-height:1.45}
 .status-big .hl{background:linear-gradient(90deg,var(--accent2),var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
 .next{list-style:none;display:grid;gap:.7rem}
 .next li{font-family:var(--kr);font-size:.92rem;color:var(--text-dim);line-height:1.6;display:flex;gap:.7rem}
-.next li span{font-family:var(--mono);font-size:.64rem;font-weight:700;color:var(--accent3);padding-top:.25rem;min-width:3.2rem;letter-spacing:.06em}
+.next li span{font-family:var(--mono);font-size:.75rem;font-weight:700;color:var(--accent3);padding-top:.25rem;min-width:4rem;letter-spacing:.04em}
 @media (max-width:1000px){.principles{grid-template-columns:1fr 1fr}.problem,.status-box{grid-template-columns:1fr;gap:2rem}}
 @media (max-width:768px){.projects{grid-template-columns:1fr}.hp-desc{display:none}.quote br{display:none}}
 @media (max-width:480px){.principles{grid-template-columns:1fr}}
@@ -251,10 +251,13 @@ h1,h2,h3,p,li{word-break:keep-all;overflow-wrap:break-word}
 }
 .skip-link{position:absolute;left:1rem;top:1rem;z-index:1000;padding:.6rem 1rem;border-radius:8px;background:#fff;color:#07080f;font-weight:700;text-decoration:none;transform:translateY(-200%)}.skip-link:focus{transform:none}
 /* 조작 영역: 모든 기기 24px 이상(WCAG 2.5.8), 터치 기기는 44px */
+.brand,footer a{min-height:24px}
+footer a{display:inline-flex;align-items:center}
 .nav-links a{padding-block:.3rem}
-@media (pointer:coarse){.lang-btn{min-width:44px;min-height:44px}.nav-links a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}}
+@media (pointer:coarse){.brand,footer a{min-height:44px}.lang-btn{min-width:44px;min-height:44px}.nav-links a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}}
 @media (pointer:coarse) and (max-width:768px){.hero{padding-top:8.8rem}}
 /* 여러 줄 제목의 줄 길이를 고르게 */
+h1,h2,h3,p,li,[data-lang]{word-break:keep-all;overflow-wrap:break-word}
 h1, h2, h3 { text-wrap: balance; }
 </style>
 <script type="speculationrules">
@@ -309,12 +312,12 @@ h1, h2, h3 { text-wrap: balance; }
   <div class="wrap hero-grid">
     <div>
       <div class="badges">
-        <span class="badge"><span class="dot"></span>Second Brain · <span data-lang="ko">운영 중</span><span data-lang="en">In operation</span></span>
+        <span class="badge"><span class="dot"></span>Second Brain · <span data-lang="ko">일부 운영 중</span><span data-lang="en">Partly running</span></span>
       </div>
       <h1 data-lang="ko">흩어진 정보를<br><span class="hl">다시 꺼내 쓸 수 있는 지식으로</span></h1>
       <h1 data-lang="en">Turning scattered information<br>into <span class="hl">knowledge you can recall</span></h1>
       <p class="lead" data-lang="ko">tiny_brain은 Tiny의 세컨드브레인 관제탑입니다. 머릿속에서만 소비되던 대화와 북마크를 데이터로 남기고, 구조화하고, 검토를 거쳐 공유합니다.</p><p class="lead" data-lang="en">tiny_brain is Tiny&#39;s second-brain control tower. Conversations and bookmarks that used to live only in my head become data — structured, reviewed, and shared.</p>
-      <p class="quote" data-lang="ko">혼돈을 기억 가능한 신호로, 신호를 검토 가능한 초안으로,<br>초안을 신뢰 가능한 발행으로.</p><p class="quote" data-lang="en">Chaos into recallable signals, signals into reviewable drafts,<br>drafts into trustworthy publications.</p>
+      <p class="quote" data-lang="ko">혼돈을 기억 가능한 신호로, 신호를 검토 가능한 초안으로, <br>초안을 신뢰 가능한 발행으로.</p><p class="quote" data-lang="en">Chaos into recallable signals, signals into reviewable drafts, <br>drafts into trustworthy publications.</p>
       <div class="ctas">
         <a href="#flow" class="btn btn-primary"><span data-lang="ko">흐름 보기</span><span data-lang="en">See the flow</span> →</a>
         <a href="/" class="btn btn-ghost">← tiny_flowlab</a>
@@ -324,9 +327,9 @@ h1, h2, h3 { text-wrap: balance; }
     <div class="hero-panel reveal" aria-label="pipeline status">
       <div class="hp-label">Pipeline · control tower</div>
       <div class="hp-row"><span class="hp-dot"></span><span class="hp-name">Collect</span><span class="hp-desc" data-lang="ko">대화 · 북마크 수집</span><span class="hp-desc" data-lang="en">Conversations · bookmarks</span><span class="hp-state">LIVE</span></div>
-      <div class="hp-row"><span class="hp-dot"></span><span class="hp-name">Structure</span><span class="hp-desc" data-lang="ko">토픽 · 인사이트 추출</span><span class="hp-desc" data-lang="en">Topics · insight extraction</span><span class="hp-state">LIVE</span></div>
-      <div class="hp-row"><span class="hp-dot wip"></span><span class="hp-name">Review</span><span class="hp-desc" data-lang="ko">사람이 고르고 판정</span><span class="hp-desc" data-lang="en">Human selection · verdict</span><span class="hp-state wip">VALIDATING</span></div>
-      <div class="hp-row"><span class="hp-dot"></span><span class="hp-name">Publish</span><span class="hp-desc" data-lang="ko">Flowlab 커뮤니티</span><span class="hp-desc" data-lang="en">Flowlab community</span><span class="hp-state">LIVE</span></div>
+      <div class="hp-row"><span class="hp-dot paused"></span><span class="hp-name">Structure</span><span class="hp-desc" data-lang="ko">토픽 · 인사이트 추출</span><span class="hp-desc" data-lang="en">Topics · insight extraction</span><span class="hp-state paused">PAUSED</span></div>
+      <div class="hp-row"><span class="hp-dot paused"></span><span class="hp-name">Review</span><span class="hp-desc" data-lang="ko">사람이 고르고 판정</span><span class="hp-desc" data-lang="en">Human selection · verdict</span><span class="hp-state paused">PAUSED</span></div>
+      <div class="hp-row"><span class="hp-dot paused"></span><span class="hp-name">Publish</span><span class="hp-desc" data-lang="ko">Flowlab 커뮤니티</span><span class="hp-desc" data-lang="en">Flowlab community</span><span class="hp-state paused">PAUSED</span></div>
       <div class="hp-row"><span class="hp-dot"></span><span class="hp-name">Monitor</span><span class="hp-desc" data-lang="ko">상태 대시보드</span><span class="hp-desc" data-lang="en">Status dashboard</span><span class="hp-state">LIVE</span></div>
       <div class="hp-row"><span class="hp-dot plan"></span><span class="hp-name">Sources+</span><span class="hp-desc" data-lang="ko">커뮤니티 · 영상 채널 확장</span><span class="hp-desc" data-lang="en">More communities · video</span><span class="hp-state plan">PLANNED</span></div>
     </div>
@@ -374,6 +377,7 @@ h1, h2, h3 { text-wrap: balance; }
       <span class="state out">published</span>
     </div>
     <p class="state-note" data-lang="ko">모든 프로젝트가 같은 상태 언어를 씁니다. 보라색은 사람이 판단하는 단계입니다.</p><p class="state-note" data-lang="en">Every project shares the same state language. Violet marks steps that need a human decision.</p>
+    <p class="state-note" data-lang="ko">지금은 수집을 운영하고, 인사이트 추출부터 발행까지는 2026년 11월부터 보류 중입니다.</p><p class="state-note" data-lang="en">Collection is running today; insight extraction through publishing has been on hold since November 2026.</p>
   </div>
 </section>
 
@@ -412,14 +416,14 @@ h1, h2, h3 { text-wrap: balance; }
         <h3>find_insight_writer</h3>
         <p data-lang="ko">수집된 대화에서 토픽을 나누고 인사이트를 추출해 글로 쓰고, Flowlab 발행까지 준비하는 AI 파이프라인.</p><p data-lang="en">AI pipeline that splits topics from collected conversations, extracts insights, writes them up and prepares them for Flowlab.</p>
         <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">SQLite FTS5</span><span class="chip">React</span><span class="chip">LLM</span></div>
-        <div class="project-date">Updated 2026.10.03</div>
+        <div class="project-date">Updated 2026.12.12</div>
       </div>
       <div class="project reveal">
         <div class="project-top"><span class="project-role">Publish</span><span class="project-status">Private</span></div>
         <h3>flowlab_community</h3>
         <p data-lang="ko">AI 커뮤니티 플랫폼. 게시판·댓글·RSVP·큐레이션과 함께, 자동화 초안을 관리자가 검수해 발행합니다.</p><p data-lang="en">AI community platform with boards, comments, RSVP and curation, where automated drafts are reviewed before publishing.</p>
         <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">PostgreSQL</span><span class="chip">TypeScript</span></div>
-        <div class="project-date">Updated 2026.07.13</div>
+        <div class="project-date">Updated 2026.11.17</div>
       </div>
       <div class="project reveal">
         <div class="project-top"><span class="project-role">Monitor</span><span class="project-status">Private</span></div>
@@ -435,17 +439,17 @@ h1, h2, h3 { text-wrap: balance; }
 <!-- STATUS -->
 <section id="status">
   <div class="wrap">
-    <div class="eyebrow">Status · 2026.10</div>
+    <div class="eyebrow">Status · 2026.12</div>
     <h2 class="kr" data-lang="ko">지금 어디까지 왔나</h2><h2 class="kr" data-lang="en">Where it stands now</h2>
     <div class="status-box">
       <p class="status-big" data-lang="ko">기술 배포는 됐고,<br><span class="hl">제품 검증은 아직이다.</span></p><p class="status-big" data-lang="en">The tech is deployed.<br><span class="hl">Product validation is not done yet.</span></p>
       <ul class="next">
-        <li data-lang="ko"><span>DONE</span>수집 · 구조화 · 발행 · 관제 파이프라인 운영</li>
-        <li data-lang="en"><span>DONE</span>Collect · structure · publish · monitor pipeline in operation</li>
-        <li data-lang="ko"><span>NOW</span>Tiny의 실제 회상·검토·발행 행동이 나아졌는지 증거 모으기</li>
-        <li data-lang="en"><span>NOW</span>Gathering evidence that Tiny&#39;s actual recall, review and publishing improved</li>
-        <li data-lang="ko"><span>NOW</span>하루 대화를 돌아보는 자동 초안 실험</li>
-        <li data-lang="en"><span>NOW</span>Experimenting with automatic daily-review drafts</li>
+        <li data-lang="ko"><span>LIVE</span>대화·북마크 수집과 상태 관제</li>
+        <li data-lang="en"><span>LIVE</span>Conversation and bookmark collection, status monitoring</li>
+        <li data-lang="ko"><span>PAUSED</span>인사이트 추출부터 Flowlab 발행까지 (2026.11부터 보류)</li>
+        <li data-lang="en"><span>PAUSED</span>Insight extraction through Flowlab publishing (on hold since 2026.11)</li>
+        <li data-lang="ko"><span>NOW</span>하루 대화 브리핑과 주간 돌아보기가 실제 회상에 도움이 되는지 확인</li>
+        <li data-lang="en"><span>NOW</span>Checking whether daily briefings and weekly look-backs actually help recall</li>
         <li data-lang="ko"><span>NEXT</span>새 수집 채널 확장은 검증을 통과한 뒤에</li>
         <li data-lang="en"><span>NEXT</span>New collection channels only after validation passes</li>
       </ul>
