@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07080f">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Profile — tiny_flowlab</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link href="/assets/fonts/fonts.css" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; --ink: #07080f; --text: #f2f3fa; --muted: #b8bdcd; --line: rgba(230, 235, 255, .28); --cyan: #71e5e2; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 24px; background: var(--ink); color: var(--text); font: 16px/1.6 'Manrope', 'Noto Sans KR', sans-serif; word-break: keep-all; }
+    main { width: 100%; max-width: 380px; }
+    h1 { margin: 0; font-size: 2rem; line-height: 1.2; letter-spacing: -.03em; }
+    p { margin: 10px 0 0; color: var(--muted); }
+    label { display: block; margin: 32px 0 8px; font-weight: 700; font-size: .875rem; }
+    .row { display: flex; gap: 8px; }
+    input { flex: 1; min-width: 0; height: 48px; padding: 0 14px; border: 1px solid var(--line); border-radius: 3px; background: transparent; color: var(--text); font: inherit; }
+    button { height: 48px; padding: 0 20px; border: 0; border-radius: 3px; background: var(--cyan); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: wait; }
+    input:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+    #message { min-height: 1.6em; color: #ffb4a8; font-size: .875rem; }
+    a { display: inline-block; margin-top: 20px; color: var(--muted); font-size: .875rem; text-underline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Profile</h1>
+    <p>강연 프로필입니다. 전달받은 비밀번호를 입력해 주세요.</p>
+    <form>
+      <label for="password">비밀번호</label>
+      <div class="row">
+        <input id="password" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="message" required autofocus>
+        <button>열기</button>
+      </div>
+      <p id="message" role="alert"></p>
+    </form>
+    <noscript><p>이 페이지를 열려면 JavaScript를 켜 주세요.</p></noscript>
+    <a href="/">홈으로</a>
+  </main>
+  <script>
+    // 비밀번호는 서버가 확인한다. 본문은 이 파일에도, 저장소에도 없다
+    const form = document.querySelector('form'), input = form.querySelector('input'), button = form.querySelector('button'), message = document.getElementById('message');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      message.textContent = '';
+      button.disabled = true;
+      try {
+        const token = btoa(String.fromCharCode(...new TextEncoder().encode('flowlab:' + input.value)));
+        // credentials: 'omit' — 틀렸을 때 브라우저 기본 로그인 창이 뜨지 않게
+        const response = await fetch('/profile/view', { headers: { Authorization: 'Basic ' + token }, credentials: 'omit', cache: 'no-store' });
+        if (response.ok) {
+          const html = await response.text();
+          document.open(); document.write(html); document.close();
+          return;
+        }
+        message.textContent = response.status === 401 ? '비밀번호가 맞지 않습니다.' : '지금은 열 수 없습니다. 잠시 후 다시 시도해 주세요.';
+      } catch (e) {
+        message.textContent = '연결하지 못했습니다. 잠시 후 다시 시도해 주세요.';
+      }
+      button.disabled = false;
+      input.select();
+    });
+  </script>
+</body>
+</html>
